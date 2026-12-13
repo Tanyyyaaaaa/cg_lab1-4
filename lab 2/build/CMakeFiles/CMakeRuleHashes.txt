@@ -1,0 +1,23 @@
+# Hashes of file build rules.
+6f42e42f84fbe61dc42f96a2c7335cfc CMakeFiles/lab_resources
+1333abc0704a99afda6af1b5effec5f2 Release/shaders/cube.frag.spv
+268b57d838019dbdc7edea9aca65ac3b Release/shaders/cube.vert.spv
+6e3875032d56a8fb5b004b4ca5eba495 third_party/glfw/src/CMakeFiles/update_mappings
+8f9ffd1683eba1630d4a27e047688cf2 third_party/glfw/src/fractional-scale-v1-client-protocol-code.h
+0c857d29684edba4ad6666a416b43f07 third_party/glfw/src/fractional-scale-v1-client-protocol.h
+9f5e37a94d7999230930b2f68c66d553 third_party/glfw/src/idle-inhibit-unstable-v1-client-protocol-code.h
+811f89ca9b417fd9f01e9b1d9af56649 third_party/glfw/src/idle-inhibit-unstable-v1-client-protocol.h
+05bed82a0123071a9330b8f52064da71 third_party/glfw/src/pointer-constraints-unstable-v1-client-protocol-code.h
+075ee6719c104ca21bb868ec830a3c4f third_party/glfw/src/pointer-constraints-unstable-v1-client-protocol.h
+e60e574376f9bc1fc1deb27b7bd40b5f third_party/glfw/src/relative-pointer-unstable-v1-client-protocol-code.h
+92d62436286cbe63e5a9760380523d68 third_party/glfw/src/relative-pointer-unstable-v1-client-protocol.h
+bc3b7c99ef8f153e5754204e596d6ca8 third_party/glfw/src/viewporter-client-protocol-code.h
+466d64a0ce1c6ea9acf3bca9adb9820e third_party/glfw/src/viewporter-client-protocol.h
+eb65c45d6e8efa94934ffcd0b4314265 third_party/glfw/src/wayland-client-protocol-code.h
+1623914cc5d87b4c73ee186246817eef third_party/glfw/src/wayland-client-protocol.h
+65d3074330365cf3778987d13ae31eab third_party/glfw/src/xdg-activation-v1-client-protocol-code.h
+8079dfd248ab7fda28345908c0715436 third_party/glfw/src/xdg-activation-v1-client-protocol.h
+5e7f05bb0e2cde53dcb335672c29d28c third_party/glfw/src/xdg-decoration-unstable-v1-client-protocol-code.h
+82c7099d85ec3069b6309c3045f4c8fa third_party/glfw/src/xdg-decoration-unstable-v1-client-protocol.h
+8a045a67d31b4ecbb4f7356e11f0dc55 third_party/glfw/src/xdg-shell-client-protocol-code.h
+b3a110fe07b28523917e534ac47bb94c third_party/glfw/src/xdg-shell-client-protocol.h

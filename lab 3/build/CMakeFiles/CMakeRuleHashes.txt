@@ -1,0 +1,24 @@
+# Hashes of file build rules.
+1db1a5e2a6fee677e6c88af5cac7a0c1 CMakeFiles/lab_resources
+1f0770fd61afa9ab828ee327acce65ab Release/assets/mai.png
+64047169bfe402cb287a1df3581b295c Release/shaders/cube.frag.spv
+a126ccef151cbd027f3adef1229c5ad4 Release/shaders/cube.vert.spv
+02afad15cac0bd50b0f62b6122f3efd5 third_party/glfw/src/CMakeFiles/update_mappings
+9cd1316483d3b2550749731a6eddf1f5 third_party/glfw/src/fractional-scale-v1-client-protocol-code.h
+5e914c8aabc9b1a94e2fa4562ca86efb third_party/glfw/src/fractional-scale-v1-client-protocol.h
+bfbf8bd3cf6fabd026a5c5089b09f130 third_party/glfw/src/idle-inhibit-unstable-v1-client-protocol-code.h
+83bee454456128cc2e342aa635dcc003 third_party/glfw/src/idle-inhibit-unstable-v1-client-protocol.h
+93103b110d97375bd1c255e0d9658a3c third_party/glfw/src/pointer-constraints-unstable-v1-client-protocol-code.h
+30d96e943b46edb7fada7347c65b388a third_party/glfw/src/pointer-constraints-unstable-v1-client-protocol.h
+932132def63af33c5418564a3e9e5c74 third_party/glfw/src/relative-pointer-unstable-v1-client-protocol-code.h
+4039c70de79b4c7a640dba4ec8c49a62 third_party/glfw/src/relative-pointer-unstable-v1-client-protocol.h
+206c362724409aaf80ecb66103e4fc55 third_party/glfw/src/viewporter-client-protocol-code.h
+803abab211a05e689fd84761affc3718 third_party/glfw/src/viewporter-client-protocol.h
+d7b06c756a12f7431b753df9964ac87d third_party/glfw/src/wayland-client-protocol-code.h
+18ec1d8f013c0971747b9f8920dffab7 third_party/glfw/src/wayland-client-protocol.h
+628a961c5a7e35444fb661d8e0eb26f4 third_party/glfw/src/xdg-activation-v1-client-protocol-code.h
+c0074bbc66857b252510921182e2f162 third_party/glfw/src/xdg-activation-v1-client-protocol.h
+dd8c4956ea88fedc4cb7cbb1cfb57414 third_party/glfw/src/xdg-decoration-unstable-v1-client-protocol-code.h
+3a8a95601236e053f1b37aca37e9ca3f third_party/glfw/src/xdg-decoration-unstable-v1-client-protocol.h
+03b843d5f57ce0e6c9395998f4ccc7a2 third_party/glfw/src/xdg-shell-client-protocol-code.h
+074770c9a1e16af4b425b1d3af48f890 third_party/glfw/src/xdg-shell-client-protocol.h

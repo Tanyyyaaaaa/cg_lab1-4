@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblab_support.a "CMakeFiles/lab_support.dir/third_party/vk-bootstrap/src/VkBootstrap.cpp.o" CMakeFiles/lab_support.dir/third_party/imgui/imgui.cpp.o CMakeFiles/lab_support.dir/third_party/imgui/imgui_draw.cpp.o CMakeFiles/lab_support.dir/third_party/imgui/imgui_widgets.cpp.o CMakeFiles/lab_support.dir/third_party/imgui/imgui_tables.cpp.o CMakeFiles/lab_support.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o CMakeFiles/lab_support.dir/third_party/imgui/backends/imgui_impl_vulkan.cpp.o
+/usr/bin/ranlib liblab_support.a

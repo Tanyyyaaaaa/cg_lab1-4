@@ -1,0 +1,16 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run with validation log",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-Command", "& $env:LAB3_EXE > log.txt 2>&1; exit $LASTEXITCODE"],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": { "LAB3_EXE": "${command:cmake.buildDirectory}/Debug/lab3.exe" }
+            },
+            "problemMatcher": []
+        }
+    ]
+}

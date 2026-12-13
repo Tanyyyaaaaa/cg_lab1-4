@@ -1,0 +1,25 @@
+# Hashes of file build rules.
+67f5bcbad185f7531c5a38391a148312 CMakeFiles/lab_resources
+83e4491fc6b3c622ebd9045477304bce Release/assets/mai.png
+ca581479dda6d6f73f6439c373b63d9a Release/shaders/cube.frag.spv
+9d5f33d794d9f6bf2e0860e9f69f7e66 Release/shaders/cube.vert.spv
+afb64b7c7eddec17749f14522b2695b5 Release/shaders/shadow.vert.spv
+2d89d5dbc87fbc4aaec20a0023fc44ce third_party/glfw/src/CMakeFiles/update_mappings
+878f1bef3aaa4347f3cfcbd1695cf80f third_party/glfw/src/fractional-scale-v1-client-protocol-code.h
+3f292d21d8d3ffacaebc6ff2660a5d76 third_party/glfw/src/fractional-scale-v1-client-protocol.h
+b7c5c760729186fb59fe37346b4d2af6 third_party/glfw/src/idle-inhibit-unstable-v1-client-protocol-code.h
+9b158651593fcf621174d87009a69635 third_party/glfw/src/idle-inhibit-unstable-v1-client-protocol.h
+5fd24c4e5e5f3727f490fcf595bf4ad1 third_party/glfw/src/pointer-constraints-unstable-v1-client-protocol-code.h
+79a8172f1c39c7d011ebe90f94715a8f third_party/glfw/src/pointer-constraints-unstable-v1-client-protocol.h
+162cd192b475ed7a54b7066e4be69072 third_party/glfw/src/relative-pointer-unstable-v1-client-protocol-code.h
+d812012e10b3bfbe85aadc92ac4fe4da third_party/glfw/src/relative-pointer-unstable-v1-client-protocol.h
+5599e7e81fbe3ed162aca35077598ac6 third_party/glfw/src/viewporter-client-protocol-code.h
+30fd0c022f81a8cc01427ad78d337584 third_party/glfw/src/viewporter-client-protocol.h
+ae686ec0a5bb9e52b032e4fb90336291 third_party/glfw/src/wayland-client-protocol-code.h
+7391620c5a1b10b609f38ed157a8c4f6 third_party/glfw/src/wayland-client-protocol.h
+c731883d41b7c214a397b7bc9a889a19 third_party/glfw/src/xdg-activation-v1-client-protocol-code.h
+4f950522a18fa653623383d278613829 third_party/glfw/src/xdg-activation-v1-client-protocol.h
+286bd6c1e15481ca939078b124da8a28 third_party/glfw/src/xdg-decoration-unstable-v1-client-protocol-code.h
+a45b63d5e140efdd048d7c68a4ca2313 third_party/glfw/src/xdg-decoration-unstable-v1-client-protocol.h
+2ed14c888ac4c38601316185dde884b1 third_party/glfw/src/xdg-shell-client-protocol-code.h
+85e74fd99da11af34f65275cebd7a5f4 third_party/glfw/src/xdg-shell-client-protocol.h

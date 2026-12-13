@@ -1,0 +1,11 @@
+/home/tanya/5sem/kg/234/Лаб 4/build/CMakeFiles/lab_support.dir
+/home/tanya/5sem/kg/234/Лаб 4/build/CMakeFiles/lab4.dir
+/home/tanya/5sem/kg/234/Лаб 4/build/CMakeFiles/lab_resources.dir
+/home/tanya/5sem/kg/234/Лаб 4/build/CMakeFiles/edit_cache.dir
+/home/tanya/5sem/kg/234/Лаб 4/build/CMakeFiles/rebuild_cache.dir
+/home/tanya/5sem/kg/234/Лаб 4/build/third_party/glfw/CMakeFiles/edit_cache.dir
+/home/tanya/5sem/kg/234/Лаб 4/build/third_party/glfw/CMakeFiles/rebuild_cache.dir
+/home/tanya/5sem/kg/234/Лаб 4/build/third_party/glfw/src/CMakeFiles/glfw.dir
+/home/tanya/5sem/kg/234/Лаб 4/build/third_party/glfw/src/CMakeFiles/update_mappings.dir
+/home/tanya/5sem/kg/234/Лаб 4/build/third_party/glfw/src/CMakeFiles/edit_cache.dir
+/home/tanya/5sem/kg/234/Лаб 4/build/third_party/glfw/src/CMakeFiles/rebuild_cache.dir

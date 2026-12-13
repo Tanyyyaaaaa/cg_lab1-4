@@ -1,0 +1,20 @@
+{
+	// CMake from Visual Studio Build Tools (it is not in PATH)
+	"cmake.useCMakePresets": "always",
+	"cmake.configureOnOpen": true,
+	"terminal.integrated.env.windows": {
+		"Path": "${env:Path};C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+	},
+
+	// Рабочая папка для отладки и снимков сцены
+	"cmake.debugConfig": {
+		"cwd": "${workspaceFolder}"
+	},
+
+	"C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+
+	"files.associations": {
+		"*.vert": "glsl",
+		"*.frag": "glsl"
+	}
+}
